@@ -13,9 +13,6 @@ public class MapDemo1 {
                 .map(num -> num+10)
                 .forEach(System.out::println);
 
-
-
-
         // Fetch all the unique even numbers and find the cube of those numbers
         System.out.println("Cube of all unique even numbers");
 
